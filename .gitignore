@@ -1,0 +1,20 @@
+# Environment variables
+.env
+
+# Scraped data output
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
